@@ -30,7 +30,11 @@ export default function LoginPage() {
         onSubmit={handleLogin}
         className="bg-white p-8 rounded shadow-md w-96"
       >
-        <h1 className="text-2xl font-bold mb-6">Login</h1>
+        <h1 className="text-2xl font-bold mb-2">AI CRM Assistant</h1>
+        <p className="text-sm text-gray-600 mb-6">
+          Track customers and notes, generate AI summaries and follow-up
+          recommendations. Sign in to view the demo dashboard.
+        </p>
 
         <input
           type="email"
@@ -64,6 +68,12 @@ export default function LoginPage() {
         >
           Login
         </button>
+        <p className="text-sm text-gray-600 mt-4 text-center">
+          New here?{" "}
+          <a href="/signup" className="text-green-700 font-medium">
+            Create an account
+          </a>
+        </p>
       </form>
     </div>
   );
