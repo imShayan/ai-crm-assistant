@@ -25,10 +25,10 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
+    <div className="min-h-screen flex items-center justify-center bg-slate-950">
       <form
         onSubmit={handleLogin}
-        className="bg-white p-8 rounded shadow-md w-96"
+        className="bg-white p-8 rounded-3xl shadow-md w-96 max-w-[92vw]"
       >
         <h1 className="text-2xl font-bold mb-2">AI CRM Assistant</h1>
         <p className="text-sm text-gray-600 mb-6">
@@ -64,7 +64,7 @@ export default function LoginPage() {
 
         <button
           type="submit"
-          className="w-full bg-green-600 text-white p-2 rounded"
+          className="w-full bg-emerald-600 text-white p-2 rounded"
         >
           Login
         </button>
