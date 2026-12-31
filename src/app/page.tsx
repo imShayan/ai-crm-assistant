@@ -14,6 +14,7 @@ import { useAuth } from "@/hooks/useAuth";
 import CustomerFormModal from "@/components/dashboard/modals/CustomerFormModal";
 import CustomerDetailModal from "@/components/dashboard/modals/CustomerDetailModal";
 import DeleteCustomerModal from "@/components/dashboard/modals/DeleteCustomerModal";
+import Landing from "@/components/landing";
 
 export default function Home() {
   const {
@@ -25,7 +26,7 @@ export default function Home() {
     updateCustomer,
   } = useCustomers();
   const { customerNotes, loadNotes, addNote } = useNotes();
-  const {  isAuthLoading, checkAuth} = useAuth();
+  const { isAuthLoading, isAuthenticated, checkAuth } = useAuth();
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCustomer, setSelectedCustomer] = useState<Customer | null>(null);
   const [isCustomerFormOpen, setIsCustomerFormOpen] = useState(false);
@@ -102,6 +103,10 @@ export default function Home() {
 
   if (isAuthLoading) {
     return <p>Authentication Loading...</p>;
+  }
+
+  if (!isAuthenticated) {
+    return <Landing />;
   }
 
   return (
